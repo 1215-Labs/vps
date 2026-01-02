@@ -1,0 +1,124 @@
+version: '3.8'
+
+services:
+  # n8n - Workflow Automation Platform
+  n8n:
+    image: docker.n8n.io/n8nio/n8n:latest
+    container_name: n8n
+    ports:
+      - "5678:5678"
+    volumes:
+      - hostinger_n8n_data:/home/node/.n8n
+      - /root/videos:/files/videos
+      - /var/www/karaoke:/files/karaoke
+      - /var/run/docker.sock:/var/run/docker.sock
+      - /usr/bin/docker:/usr/bin/docker:ro
+    environment:
+      - WEBHOOK_URL=https://n8n.1215group.com
+      - N8N_BLOCK_FILE_ACCESS_TO_N8N_FILES=false
+      - N8N_RUNNERS_ENABLED=true
+      - N8N_RESTRICT_FILE_ACCESS_TO=/
+      - N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS=true
+      - OLLAMA_HOST=http://ollama:11434
+      - TZ=UTC
+      - N8N_GIT_NODE_DISABLE_BARE_REPOS=false
+      - N8N_BLOCK_ENV_ACCESS_IN_NODE=false
+      - N8N_SECURE_COOKIE=true
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://localhost:5678/healthz"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # n8n Runners - Task execution runners
+  n8n-runners:
+    image: n8nio/runners:latest
+    container_name: n8n-runners
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://localhost:5680/healthz"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # Open WebUI - AI Chat Interface
+  open-webui:
+    image: ghcr.io/open-webui/open-webui:latest
+    container_name: open-webui
+    ports:
+      - "3000:8080"
+    volumes:
+      - hostinger_openwebui_data:/app/backend/data
+    environment:
+      - OLLAMA_BASE_URL=http://ollama:11434
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # Ollama - LLM Inference Engine
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama
+    volumes:
+      - hostinger_ollama_data:/root/.ollama
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # n8n-MCP - Claude Code Integration
+  n8n-mcp:
+    image: ghcr.io/czlonkowski/n8n-mcp:latest
+    container_name: n8n-mcp
+    command: tail -f /dev/null
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "test", "-f", "/dev/null"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # FFmpeg - Media Processing
+  ffmpeg:
+    image: linuxserver/ffmpeg:latest
+    container_name: ffmpeg
+    command: tail -f /dev/null
+    volumes:
+      - /root/videos:/videos
+    restart: unless-stopped
+
+  # yt-dlp - YouTube Downloader (Custom Build)
+  yt-dlp:
+    image: hostinger-yt-dlp:latest
+    container_name: yt-dlp
+    command: tail -f /dev/null
+    volumes:
+      - /root/videos:/downloads
+    restart: unless-stopped
+
+  # Demucs - Audio Source Separation (Custom Build)
+  demucs:
+    image: hostinger-demucs:latest
+    container_name: demucs
+    command: tail -f /dev/null
+    volumes:
+      - /root/videos:/audio
+    restart: unless-stopped
+
+volumes:
+  hostinger_n8n_data:
+    external: true
+  hostinger_openwebui_data:
+    external: true
+  hostinger_ollama_data:
+    external: true
+
+networks:
+  default:
+    name: hostinger_network

@@ -1,0 +1,284 @@
+[
+    {
+        "Id": "536b58e1868363c3371df05d1b4d7b7c9942f76f2a7ad9c776b8b64d3904a1b4",
+        "Created": "2025-12-31T13:39:06.669033927Z",
+        "Path": "tini",
+        "Args": [
+            "--",
+            "/usr/local/bin/task-runner-launcher",
+            "javascript",
+            "python"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 123479,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2025-12-31T13:39:48.425491746Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-01-02T01:53:44.400790582Z",
+                        "End": "2026-01-02T01:53:44.443538895Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-01-02T01:54:14.444496051Z",
+                        "End": "2026-01-02T01:54:14.487518873Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-01-02T01:54:44.488410911Z",
+                        "End": "2026-01-02T01:54:44.537484003Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-01-02T01:55:14.538417518Z",
+                        "End": "2026-01-02T01:55:14.579489913Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-01-02T01:55:44.580122542Z",
+                        "End": "2026-01-02T01:55:44.632057178Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:8c4d5dc7cbc5fba8aad1f72437b8aed4caf0db756531de2c39d8fa6e3e0e143f",
+        "ResolvConfPath": "/var/lib/docker/containers/536b58e1868363c3371df05d1b4d7b7c9942f76f2a7ad9c776b8b64d3904a1b4/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/536b58e1868363c3371df05d1b4d7b7c9942f76f2a7ad9c776b8b64d3904a1b4/hostname",
+        "HostsPath": "/var/lib/docker/containers/536b58e1868363c3371df05d1b4d7b7c9942f76f2a7ad9c776b8b64d3904a1b4/hosts",
+        "LogPath": "/var/lib/docker/containers/536b58e1868363c3371df05d1b4d7b7c9942f76f2a7ad9c776b8b64d3904a1b4/536b58e1868363c3371df05d1b4d7b7c9942f76f2a7ad9c776b8b64d3904a1b4-json.log",
+        "Name": "/n8n-runners",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "docker-default",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": null,
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "root_default",
+            "PortBindings": {},
+            "RestartPolicy": {
+                "Name": "unless-stopped",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "Storage": {
+            "RootFS": {
+                "Snapshot": {
+                    "Name": "overlayfs"
+                }
+            }
+        },
+        "Mounts": [],
+        "Config": {
+            "Hostname": "536b58e18683",
+            "Domainname": "",
+            "User": "runner",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "5680/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "N8N_RUNNERS_TASK_BROKER_URI=http://n8n:5679",
+                "N8N_RUNNERS_LAUNCHER_HEALTH_CHECK_PORT=5680",
+                "N8N_RUNNERS_AUTH_TOKEN=67a7624065c1219a583f383aba2376dcdd6909701fa64237b995cb5183945147",
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.13.11",
+                "PYTHON_SHA256=16ede7bb7cdbfa895d11b0642fa0e523f291e6487194d53cf6d3b338c3a17ea2",
+                "NODE_ENV=production",
+                "N8N_RELEASE_TYPE=stable",
+                "SHELL=/bin/sh"
+            ],
+            "Cmd": [
+                "javascript",
+                "python"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD",
+                    "wget",
+                    "--spider",
+                    "-q",
+                    "http://localhost:5680/healthz"
+                ],
+                "Interval": 30000000000,
+                "Timeout": 5000000000,
+                "Retries": 5
+            },
+            "Image": "n8nio/runners:latest",
+            "Volumes": null,
+            "WorkingDir": "/home/runner",
+            "Entrypoint": [
+                "tini",
+                "--",
+                "/usr/local/bin/task-runner-launcher"
+            ],
+            "Labels": {
+                "com.docker.compose.config-hash": "2cf9a9a2f164b9415772a13a7e454c94e66caf5ce7952aedef5effbb07d9c308",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "n8n:service_healthy:false",
+                "com.docker.compose.image": "sha256:8c4d5dc7cbc5fba8aad1f72437b8aed4caf0db756531de2c39d8fa6e3e0e143f",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "root",
+                "com.docker.compose.project.config_files": "/root/docker-compose.yml",
+                "com.docker.compose.project.working_dir": "/root",
+                "com.docker.compose.service": "n8n-runners",
+                "com.docker.compose.version": "5.0.0",
+                "org.opencontainers.image.description": "Sidecar image providing n8n task runners for JavaScript and Python code execution",
+                "org.opencontainers.image.source": "https://github.com/n8n-io/n8n",
+                "org.opencontainers.image.title": "n8n task runners",
+                "org.opencontainers.image.url": "https://n8n.io",
+                "org.opencontainers.image.version": "2.1.4"
+            }
+        },
+        "NetworkSettings": {
+            "SandboxID": "a1cf066687aa4034d3bef822be5bb7a3199bd831e73c508ae3de0583d38863f2",
+            "SandboxKey": "/var/run/docker/netns/a1cf066687aa",
+            "Ports": {
+                "5680/tcp": null
+            },
+            "Networks": {
+                "root_default": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": [
+                        "n8n-runners",
+                        "n8n-runners"
+                    ],
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "af7e19313b59efab08783be1d9efe58933f2b927db4f9ea80865351a3eb0f304",
+                    "EndpointID": "c3b069fef290a1ed7af6e4e9bbbe2d1366129a8a18e45778ec3852814cbbbaca",
+                    "Gateway": "172.18.0.1",
+                    "IPAddress": "172.18.0.7",
+                    "MacAddress": "b6:5d:40:6f:ed:2e",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "n8n-runners",
+                        "536b58e18683"
+                    ]
+                }
+            }
+        },
+        "ImageManifestDescriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:b9e52d64dff38c12516489d741fbf1ef200309c2e165adfefad3eeae395bb357",
+            "size": 3150,
+            "platform": {
+                "architecture": "amd64",
+                "os": "linux"
+            }
+        }
+    }
+]

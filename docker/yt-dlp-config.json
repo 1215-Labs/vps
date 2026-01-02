@@ -1,0 +1,227 @@
+[
+    {
+        "Id": "6bbe73e7e75b39b3413779e5563a004230c8b0ffb379129518d8058e21587193",
+        "Created": "2026-01-02T01:32:57.29074952Z",
+        "Path": "tail",
+        "Args": [
+            "-f",
+            "/dev/null"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 553391,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-01-02T01:33:04.314338982Z",
+            "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "Image": "sha256:974b937861c07be12439ad59c230ac3f15bb2c025d29e6fe64cd75b78eed4198",
+        "ResolvConfPath": "/var/lib/docker/containers/6bbe73e7e75b39b3413779e5563a004230c8b0ffb379129518d8058e21587193/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/6bbe73e7e75b39b3413779e5563a004230c8b0ffb379129518d8058e21587193/hostname",
+        "HostsPath": "/var/lib/docker/containers/6bbe73e7e75b39b3413779e5563a004230c8b0ffb379129518d8058e21587193/hosts",
+        "LogPath": "/var/lib/docker/containers/6bbe73e7e75b39b3413779e5563a004230c8b0ffb379129518d8058e21587193/6bbe73e7e75b39b3413779e5563a004230c8b0ffb379129518d8058e21587193-json.log",
+        "Name": "/yt-dlp",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "docker-default",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "/root/videos:/data:rw"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "hostinger_default",
+            "PortBindings": {},
+            "RestartPolicy": {
+                "Name": "no",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "Storage": {
+            "RootFS": {
+                "Snapshot": {
+                    "Name": "overlayfs"
+                }
+            }
+        },
+        "Mounts": [
+            {
+                "Type": "bind",
+                "Source": "/root/videos",
+                "Destination": "/data",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            }
+        ],
+        "Config": {
+            "Hostname": "6bbe73e7e75b",
+            "Domainname": "",
+            "User": "",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LANG=C.UTF-8",
+                "GPG_KEY=A035C8C19219BA821ECEA86B64E628F8D684696D",
+                "PYTHON_VERSION=3.11.14",
+                "PYTHON_SHA256=8d3ed8ec5c88c1c95f5e558612a725450d2452813ddad5e58fdb1a53b1209b78"
+            ],
+            "Cmd": null,
+            "Image": "hostinger-yt-dlp",
+            "Volumes": null,
+            "WorkingDir": "/data",
+            "Entrypoint": [
+                "tail",
+                "-f",
+                "/dev/null"
+            ],
+            "Labels": {
+                "com.docker.compose.config-hash": "644ca87b26bfc270cb8da0e0ce6d5451480e356e5d137e2ad2a087301d970499",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "",
+                "com.docker.compose.image": "sha256:974b937861c07be12439ad59c230ac3f15bb2c025d29e6fe64cd75b78eed4198",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "hostinger",
+                "com.docker.compose.project.config_files": "/root/Hostinger/docker-compose.yml",
+                "com.docker.compose.project.working_dir": "/root/Hostinger",
+                "com.docker.compose.service": "yt-dlp",
+                "com.docker.compose.version": "5.0.0"
+            }
+        },
+        "NetworkSettings": {
+            "SandboxID": "23c309f37758472805383346f3bccf0d7e80857f5601fdfca6677e663c928acd",
+            "SandboxKey": "/var/run/docker/netns/23c309f37758",
+            "Ports": {},
+            "Networks": {
+                "hostinger_default": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": [
+                        "yt-dlp",
+                        "yt-dlp"
+                    ],
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "5896782cf498d1c706a13227dbf7175df3ca761b0004e657ff8d203f88a2207a",
+                    "EndpointID": "43161791e309965ac8333cc621e67987b9eae124ffa127419d7e3dac05ac8882",
+                    "Gateway": "172.19.0.1",
+                    "IPAddress": "172.19.0.4",
+                    "MacAddress": "e2:b1:66:b0:ee:77",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "yt-dlp",
+                        "6bbe73e7e75b"
+                    ]
+                }
+            }
+        },
+        "ImageManifestDescriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:1bb96929e087a42541ff4a85292530eaf497bb03b62d4170b0405c64bf94c837",
+            "size": 1629,
+            "platform": {
+                "architecture": "amd64",
+                "os": "linux"
+            }
+        }
+    }
+]

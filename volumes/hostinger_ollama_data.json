@@ -1,0 +1,16 @@
+[
+    {
+        "CreatedAt": "2026-01-02T01:32:57Z",
+        "Driver": "local",
+        "Labels": {
+            "com.docker.compose.config-hash": "78349a00d9d7831797458986b64b031908f6dfbb91a8c4ffe26242e9b961726c",
+            "com.docker.compose.project": "hostinger",
+            "com.docker.compose.version": "5.0.0",
+            "com.docker.compose.volume": "ollama_data"
+        },
+        "Mountpoint": "/var/lib/docker/volumes/hostinger_ollama_data/_data",
+        "Name": "hostinger_ollama_data",
+        "Options": null,
+        "Scope": "local"
+    }
+]

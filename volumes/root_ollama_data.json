@@ -1,0 +1,16 @@
+[
+    {
+        "CreatedAt": "2025-12-30T17:56:21Z",
+        "Driver": "local",
+        "Labels": {
+            "com.docker.compose.config-hash": "e4caaf506d46472c541aa7f30f47c1c8f1f7549183753932d0cd1222c2e49bae",
+            "com.docker.compose.project": "root",
+            "com.docker.compose.version": "5.0.0",
+            "com.docker.compose.volume": "ollama_data"
+        },
+        "Mountpoint": "/var/lib/docker/volumes/root_ollama_data/_data",
+        "Name": "root_ollama_data",
+        "Options": null,
+        "Scope": "local"
+    }
+]

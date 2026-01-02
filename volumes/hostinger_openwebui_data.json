@@ -1,0 +1,16 @@
+[
+    {
+        "CreatedAt": "2026-01-02T01:32:57Z",
+        "Driver": "local",
+        "Labels": {
+            "com.docker.compose.config-hash": "9547d68137a832d567b3720568a7de54240dd6286da80c72271940760737c505",
+            "com.docker.compose.project": "hostinger",
+            "com.docker.compose.version": "5.0.0",
+            "com.docker.compose.volume": "openwebui_data"
+        },
+        "Mountpoint": "/var/lib/docker/volumes/hostinger_openwebui_data/_data",
+        "Name": "hostinger_openwebui_data",
+        "Options": null,
+        "Scope": "local"
+    }
+]

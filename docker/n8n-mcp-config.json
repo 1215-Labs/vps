@@ -1,0 +1,281 @@
+[
+    {
+        "Id": "ea2d53047f800190dbfc24a7f2e482a670db6156e148be402a393bb93eac2dae",
+        "Created": "2026-01-02T01:32:57.46441Z",
+        "Path": "tail",
+        "Args": [
+            "-f",
+            "/dev/null"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 553806,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-01-02T01:33:35.471636335Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-01-02T01:51:01.754929458Z",
+                        "End": "2026-01-02T01:51:06.816179919Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-01-02T01:52:06.817217384Z",
+                        "End": "2026-01-02T01:52:11.875535193Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-01-02T01:53:11.876243957Z",
+                        "End": "2026-01-02T01:53:16.940433381Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-01-02T01:54:16.940816562Z",
+                        "End": "2026-01-02T01:54:22.004225346Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-01-02T01:55:22.005274936Z",
+                        "End": "2026-01-02T01:55:27.067553495Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:40ba88aeca507fdbbdbf77bc5ec344c6d31e2477334deb704ab8f1cbcbcbaae4",
+        "ResolvConfPath": "/var/lib/docker/containers/ea2d53047f800190dbfc24a7f2e482a670db6156e148be402a393bb93eac2dae/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/ea2d53047f800190dbfc24a7f2e482a670db6156e148be402a393bb93eac2dae/hostname",
+        "HostsPath": "/var/lib/docker/containers/ea2d53047f800190dbfc24a7f2e482a670db6156e148be402a393bb93eac2dae/hosts",
+        "LogPath": "/var/lib/docker/containers/ea2d53047f800190dbfc24a7f2e482a670db6156e148be402a393bb93eac2dae/ea2d53047f800190dbfc24a7f2e482a670db6156e148be402a393bb93eac2dae-json.log",
+        "Name": "/n8n-mcp",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "docker-default",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": null,
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "hostinger_default",
+            "PortBindings": {},
+            "RestartPolicy": {
+                "Name": "unless-stopped",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "Storage": {
+            "RootFS": {
+                "Snapshot": {
+                    "Name": "overlayfs"
+                }
+            }
+        },
+        "Mounts": [],
+        "Config": {
+            "Hostname": "ea2d53047f80",
+            "Domainname": "",
+            "User": "nodejs",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "3000/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "N8N_API_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5ZjhhMjcyNi01MTMwLTQ3NTUtOWVkNS0wNTk3YTEyM2VlYjYiLCJpc3MiOiJuOG4iLCJhdWQiOiJwdWJsaWMtYXBpIiwiaWF0IjoxNzY3MTA1NDU3fQ.N9pO-Avqiwxphk5DwF7cdNjPVG43vork3blOBgekkQ8",
+                "N8N_MCP_TELEMETRY_DISABLED=true",
+                "MCP_MODE=stdio",
+                "LOG_LEVEL=error",
+                "DISABLE_CONSOLE_OUTPUT=true",
+                "N8N_API_URL=http://n8n:5678/api/v1",
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "NODE_VERSION=22.21.1",
+                "YARN_VERSION=1.22.22",
+                "IS_DOCKER=true"
+            ],
+            "Cmd": null,
+            "Healthcheck": {
+                "Test": [
+                    "CMD-SHELL",
+                    "echo '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"initialize\",\"params\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{},\"clientInfo\":{\"name\":\"healthcheck\",\"version\":\"1.0\"}}}' | timeout 5 node dist/mcp/index.js | grep -q 'protocolVersion'"
+                ],
+                "Interval": 60000000000,
+                "Timeout": 10000000000,
+                "StartPeriod": 10000000000,
+                "Retries": 3
+            },
+            "Image": "ghcr.io/czlonkowski/n8n-mcp:latest",
+            "Volumes": null,
+            "WorkingDir": "/app",
+            "Entrypoint": [
+                "tail",
+                "-f",
+                "/dev/null"
+            ],
+            "Labels": {
+                "com.docker.compose.config-hash": "fc53dd3946fb1d5ceb6d8eb186bab69ddb52b3afa6d77ce6ae26514111b819db",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "n8n:service_started:false",
+                "com.docker.compose.image": "sha256:40ba88aeca507fdbbdbf77bc5ec344c6d31e2477334deb704ab8f1cbcbcbaae4",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "hostinger",
+                "com.docker.compose.project.config_files": "/root/Hostinger/docker-compose.yml",
+                "com.docker.compose.project.working_dir": "/root/Hostinger",
+                "com.docker.compose.service": "n8n-mcp",
+                "com.docker.compose.version": "5.0.0",
+                "org.opencontainers.image.created": "2025-12-26T14:01:36.979Z",
+                "org.opencontainers.image.description": "A MCP for Claude Desktop / Claude Code / Windsurf / Cursor to build n8n workflows for you",
+                "org.opencontainers.image.licenses": "MIT",
+                "org.opencontainers.image.revision": "808088f25eccf3cf73a90017af9f5abdd1893886",
+                "org.opencontainers.image.source": "https://github.com/czlonkowski/n8n-mcp",
+                "org.opencontainers.image.title": "n8n-mcp",
+                "org.opencontainers.image.url": "https://github.com/czlonkowski/n8n-mcp",
+                "org.opencontainers.image.version": "2.31.3"
+            },
+            "StopSignal": "SIGTERM"
+        },
+        "NetworkSettings": {
+            "SandboxID": "702dd58bd9674e16fe7e94bf5ce9780feb9f8286ef7658be4676b9a1d593f697",
+            "SandboxKey": "/var/run/docker/netns/702dd58bd967",
+            "Ports": {
+                "3000/tcp": null
+            },
+            "Networks": {
+                "hostinger_default": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": [
+                        "n8n-mcp",
+                        "n8n-mcp"
+                    ],
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "5896782cf498d1c706a13227dbf7175df3ca761b0004e657ff8d203f88a2207a",
+                    "EndpointID": "75cc44ae9637e8bac3ab4bcc5b7229704f37facaa51e165503fb65ae612d74c1",
+                    "Gateway": "172.19.0.1",
+                    "IPAddress": "172.19.0.8",
+                    "MacAddress": "8e:41:69:4a:8d:9f",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "n8n-mcp",
+                        "ea2d53047f80"
+                    ]
+                }
+            }
+        },
+        "ImageManifestDescriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:8c7c751282860ff1662325ad16051a8891bb7c0a771753730eb860ea0fe64f21",
+            "size": 3523,
+            "platform": {
+                "architecture": "amd64",
+                "os": "linux"
+            }
+        }
+    }
+]

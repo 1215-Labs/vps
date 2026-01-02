@@ -1,0 +1,11 @@
+[
+    {
+        "CreatedAt": "2025-12-31T13:07:14Z",
+        "Driver": "local",
+        "Labels": null,
+        "Mountpoint": "/var/lib/docker/volumes/n8n_data/_data",
+        "Name": "n8n_data",
+        "Options": null,
+        "Scope": "local"
+    }
+]

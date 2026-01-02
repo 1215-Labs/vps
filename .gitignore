@@ -1,0 +1,41 @@
+# Sensitive files (contains secrets)
+*-env.txt
+*.env
+.env.*
+*password*
+*secret*
+*key*.txt
+*credentials*
+
+# Large binary files (store in Git LFS or external storage)
+custom-images/*.tar.gz
+*.tar
+*.tar.gz
+
+# Docker runtime files
+.docker/
+
+# Temporary files
+*.log
+*.tmp
+tmp/
+temp/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Keep directory structure
+!.gitkeep
+
+# Keep documentation about images but not the images themselves
+!custom-images/README.md
+!custom-images/*/Dockerfile

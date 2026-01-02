@@ -1,0 +1,356 @@
+[
+    {
+        "Id": "400510a649515932a333d5065c2b3a78aa3c011cb5462ec4dd876b939b772a31",
+        "Created": "2026-01-02T01:32:57.397265021Z",
+        "Path": "tini",
+        "Args": [
+            "--",
+            "/docker-entrypoint.sh"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 553654,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-01-02T01:33:35.233556766Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-01-02T01:53:38.98681707Z",
+                        "End": "2026-01-02T01:53:39.026993956Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-01-02T01:54:09.027457178Z",
+                        "End": "2026-01-02T01:54:09.073197561Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-01-02T01:54:39.07437168Z",
+                        "End": "2026-01-02T01:54:39.121645163Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-01-02T01:55:09.122594351Z",
+                        "End": "2026-01-02T01:55:09.164973513Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-01-02T01:55:39.165397168Z",
+                        "End": "2026-01-02T01:55:39.206814336Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:85214df20cd7bc020f8e4b0f60f87ea87f0a754ca7ba3d1ccdfc503ccd6e7f9c",
+        "ResolvConfPath": "/var/lib/docker/containers/400510a649515932a333d5065c2b3a78aa3c011cb5462ec4dd876b939b772a31/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/400510a649515932a333d5065c2b3a78aa3c011cb5462ec4dd876b939b772a31/hostname",
+        "HostsPath": "/var/lib/docker/containers/400510a649515932a333d5065c2b3a78aa3c011cb5462ec4dd876b939b772a31/hosts",
+        "LogPath": "/var/lib/docker/containers/400510a649515932a333d5065c2b3a78aa3c011cb5462ec4dd876b939b772a31/400510a649515932a333d5065c2b3a78aa3c011cb5462ec4dd876b939b772a31-json.log",
+        "Name": "/n8n",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "docker-default",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "hostinger_n8n_data:/home/node/.n8n:rw",
+                "/root/videos:/files/videos:rw",
+                "/var/www/karaoke:/files/karaoke:rw",
+                "/var/run/docker.sock:/var/run/docker.sock:rw",
+                "/usr/bin/docker:/usr/bin/docker:ro"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "hostinger_default",
+            "PortBindings": {
+                "5678/tcp": [
+                    {
+                        "HostIp": "",
+                        "HostPort": "5678"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "unless-stopped",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": [
+                "988"
+            ],
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "Storage": {
+            "RootFS": {
+                "Snapshot": {
+                    "Name": "overlayfs"
+                }
+            }
+        },
+        "Mounts": [
+            {
+                "Type": "volume",
+                "Name": "hostinger_n8n_data",
+                "Source": "/var/lib/docker/volumes/hostinger_n8n_data/_data",
+                "Destination": "/home/node/.n8n",
+                "Driver": "local",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": ""
+            },
+            {
+                "Type": "bind",
+                "Source": "/root/videos",
+                "Destination": "/files/videos",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/var/www/karaoke",
+                "Destination": "/files/karaoke",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/var/run/docker.sock",
+                "Destination": "/var/run/docker.sock",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/usr/bin/docker",
+                "Destination": "/usr/bin/docker",
+                "Mode": "ro",
+                "RW": false,
+                "Propagation": "rprivate"
+            }
+        ],
+        "Config": {
+            "Hostname": "400510a64951",
+            "Domainname": "",
+            "User": "node",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "5678/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "WEBHOOK_URL=https://n8n.1215group.com",
+                "N8N_BLOCK_FILE_ACCESS_TO_N8N_FILES=false",
+                "N8N_RUNNERS_ENABLED=true",
+                "N8N_RESTRICT_FILE_ACCESS_TO=/",
+                "N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS=true",
+                "OLLAMA_HOST=http://ollama:11434",
+                "TZ=UTC",
+                "N8N_WEBHOOK_BEARER_TOKEN=82934f3dacdb5da57b65ed6619ed0409d4034ba1f2594409fca0fe405248698d",
+                "N8N_GIT_NODE_DISABLE_BARE_REPOS=false",
+                "N8N_BLOCK_ENV_ACCESS_IN_NODE=false",
+                "GENERIC_TIMEZONE=UTC",
+                "NODES_EXCLUDE=\"[]\"",
+                "N8N_SECURE_COOKIE=true",
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "NODE_VERSION=22.21.1",
+                "YARN_VERSION=1.22.22",
+                "NODE_ICU_DATA=/usr/local/lib/node_modules/full-icu",
+                "NODE_ENV=production",
+                "N8N_RELEASE_TYPE=stable",
+                "SHELL=/bin/sh"
+            ],
+            "Cmd": null,
+            "Healthcheck": {
+                "Test": [
+                    "CMD",
+                    "wget",
+                    "--spider",
+                    "-q",
+                    "http://localhost:5678/healthz"
+                ],
+                "Interval": 30000000000,
+                "Timeout": 5000000000,
+                "Retries": 5
+            },
+            "Image": "docker.n8n.io/n8nio/n8n",
+            "Volumes": null,
+            "WorkingDir": "/home/node",
+            "Entrypoint": [
+                "tini",
+                "--",
+                "/docker-entrypoint.sh"
+            ],
+            "Labels": {
+                "com.docker.compose.config-hash": "a2fd0d1a99906915aa2ed0d5328275abe440c36a5317d19a43013b40a19db616",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "ollama:service_healthy:false",
+                "com.docker.compose.image": "sha256:85214df20cd7bc020f8e4b0f60f87ea87f0a754ca7ba3d1ccdfc503ccd6e7f9c",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "hostinger",
+                "com.docker.compose.project.config_files": "/root/Hostinger/docker-compose.yml",
+                "com.docker.compose.project.working_dir": "/root/Hostinger",
+                "com.docker.compose.service": "n8n",
+                "com.docker.compose.version": "5.0.0",
+                "org.opencontainers.image.description": "Workflow Automation Tool",
+                "org.opencontainers.image.source": "https://github.com/n8n-io/n8n",
+                "org.opencontainers.image.title": "n8n",
+                "org.opencontainers.image.url": "https://n8n.io",
+                "org.opencontainers.image.version": "2.1.4"
+            }
+        },
+        "NetworkSettings": {
+            "SandboxID": "adccfe792c374e5cbe593a289f75873cf4d08b1e2e7551eb0a35fb9bcdef0fb3",
+            "SandboxKey": "/var/run/docker/netns/adccfe792c37",
+            "Ports": {
+                "5678/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "5678"
+                    },
+                    {
+                        "HostIp": "::",
+                        "HostPort": "5678"
+                    }
+                ]
+            },
+            "Networks": {
+                "hostinger_default": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": [
+                        "n8n",
+                        "n8n"
+                    ],
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "5896782cf498d1c706a13227dbf7175df3ca761b0004e657ff8d203f88a2207a",
+                    "EndpointID": "c95f882a3385b463aa199c4094a44a10bad312d911ac2bad397cd5534308fffe",
+                    "Gateway": "172.19.0.1",
+                    "IPAddress": "172.19.0.7",
+                    "MacAddress": "66:62:1e:97:2c:2f",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "n8n",
+                        "400510a64951"
+                    ]
+                }
+            }
+        },
+        "ImageManifestDescriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:45885058a2024dc79e556ada7f88c6dc8c530f6b5efc540f12512d602295b87b",
+            "size": 2772,
+            "platform": {
+                "architecture": "amd64",
+                "os": "linux"
+            }
+        }
+    }
+]

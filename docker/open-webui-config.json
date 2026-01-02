@@ -1,0 +1,356 @@
+[
+    {
+        "Id": "c72244592ef0db443fd356776e1130c85bc044faa42698ca877a211af2747e7e",
+        "Created": "2026-01-02T01:32:57.399095065Z",
+        "Path": "bash",
+        "Args": [
+            "start.sh"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 553646,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-01-02T01:33:35.232556845Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-01-02T01:53:39.286701892Z",
+                        "End": "2026-01-02T01:53:39.33869074Z",
+                        "ExitCode": 0,
+                        "Output": "  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    15  100    15    0     0   5413      0 --:--:-- --:--:-- --:--:--  7500\n{\"status\":true}"
+                    },
+                    {
+                        "Start": "2026-01-02T01:54:09.339935743Z",
+                        "End": "2026-01-02T01:54:09.389470248Z",
+                        "ExitCode": 0,
+                        "Output": "  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    15  100    15    0     0   4881      0 --:--:-- --:--:-- --:--:--  5000\n{\"status\":true}"
+                    },
+                    {
+                        "Start": "2026-01-02T01:54:39.390029425Z",
+                        "End": "2026-01-02T01:54:39.449900123Z",
+                        "ExitCode": 0,
+                        "Output": "  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    15  100    15    0     0   5324      0 --:--:-- --:--:-- --:--:--  7500\n{\"status\":true}"
+                    },
+                    {
+                        "Start": "2026-01-02T01:55:09.450989283Z",
+                        "End": "2026-01-02T01:55:09.51459974Z",
+                        "ExitCode": 0,
+                        "Output": "  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    15  100    15    0     0   5647      0 --:--:-- --:--:-- --:--:--  7500\n{\"status\":true}"
+                    },
+                    {
+                        "Start": "2026-01-02T01:55:39.5156104Z",
+                        "End": "2026-01-02T01:55:39.571014268Z",
+                        "ExitCode": 0,
+                        "Output": "  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    15  100    15    0     0   4643      0 --:--:-- --:--:-- --:--:--  5000\n{\"status\":true}"
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:18c1475e636245e2f439b59b4a2b38e1965c881856092d21e5efc38da7e1dac3",
+        "ResolvConfPath": "/var/lib/docker/containers/c72244592ef0db443fd356776e1130c85bc044faa42698ca877a211af2747e7e/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/c72244592ef0db443fd356776e1130c85bc044faa42698ca877a211af2747e7e/hostname",
+        "HostsPath": "/var/lib/docker/containers/c72244592ef0db443fd356776e1130c85bc044faa42698ca877a211af2747e7e/hosts",
+        "LogPath": "/var/lib/docker/containers/c72244592ef0db443fd356776e1130c85bc044faa42698ca877a211af2747e7e/c72244592ef0db443fd356776e1130c85bc044faa42698ca877a211af2747e7e-json.log",
+        "Name": "/open-webui",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "docker-default",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "hostinger_openwebui_data:/app/backend/data:rw"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "hostinger_default",
+            "PortBindings": {
+                "8080/tcp": [
+                    {
+                        "HostIp": "",
+                        "HostPort": "3000"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "unless-stopped",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "Mounts": [
+                {
+                    "Type": "bind",
+                    "Source": "/root/Hostinger/webui_secret.key",
+                    "Target": "/run/secrets/webui_secret",
+                    "ReadOnly": true,
+                    "BindOptions": {}
+                }
+            ],
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "Storage": {
+            "RootFS": {
+                "Snapshot": {
+                    "Name": "overlayfs"
+                }
+            }
+        },
+        "Mounts": [
+            {
+                "Type": "volume",
+                "Name": "hostinger_openwebui_data",
+                "Source": "/var/lib/docker/volumes/hostinger_openwebui_data/_data",
+                "Destination": "/app/backend/data",
+                "Driver": "local",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": ""
+            },
+            {
+                "Type": "bind",
+                "Source": "/root/Hostinger/webui_secret.key",
+                "Destination": "/run/secrets/webui_secret",
+                "Mode": "",
+                "RW": false,
+                "Propagation": "rprivate"
+            }
+        ],
+        "Config": {
+            "Hostname": "c72244592ef0",
+            "Domainname": "",
+            "User": "0:0",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "8080/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "WEBUI_SECRET_KEY_FILE=/run/secrets/webui_secret",
+                "N8N_WEBHOOK_TIMEOUT_SECONDS=120",
+                "N8N_WEBHOOK_BASE_URL=http://n8n:5678",
+                "N8N_WEBHOOK_PATH=openwebui-chat",
+                "N8N_WEBHOOK_URL=",
+                "OLLAMA_BASE_URL=http://ollama:11434",
+                "CORS_ALLOW_ORIGIN=https://openwebui.1215group.com",
+                "N8N_WEBHOOK_BEARER_TOKEN=82934f3dacdb5da57b65ed6619ed0409d4034ba1f2594409fca0fe405248698d",
+                "USER_AGENT=openwebui-kvm8",
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LANG=C.UTF-8",
+                "GPG_KEY=A035C8C19219BA821ECEA86B64E628F8D684696D",
+                "PYTHON_VERSION=3.11.14",
+                "PYTHON_SHA256=8d3ed8ec5c88c1c95f5e558612a725450d2452813ddad5e58fdb1a53b1209b78",
+                "PYTHONUNBUFFERED=1",
+                "ENV=prod",
+                "PORT=8080",
+                "USE_OLLAMA_DOCKER=false",
+                "USE_CUDA_DOCKER=false",
+                "USE_SLIM_DOCKER=false",
+                "USE_CUDA_DOCKER_VER=cu128",
+                "USE_EMBEDDING_MODEL_DOCKER=sentence-transformers/all-MiniLM-L6-v2",
+                "USE_RERANKING_MODEL_DOCKER=",
+                "OPENAI_API_BASE_URL=",
+                "OPENAI_API_KEY=",
+                "WEBUI_SECRET_KEY=",
+                "SCARF_NO_ANALYTICS=true",
+                "DO_NOT_TRACK=true",
+                "ANONYMIZED_TELEMETRY=false",
+                "WHISPER_MODEL=base",
+                "WHISPER_MODEL_DIR=/app/backend/data/cache/whisper/models",
+                "RAG_EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2",
+                "RAG_RERANKING_MODEL=",
+                "SENTENCE_TRANSFORMERS_HOME=/app/backend/data/cache/embedding/models",
+                "TIKTOKEN_ENCODING_NAME=cl100k_base",
+                "TIKTOKEN_CACHE_DIR=/app/backend/data/cache/tiktoken",
+                "HF_HOME=/app/backend/data/cache/embedding/models",
+                "HOME=/root",
+                "WEBUI_BUILD_VERSION=a7271532f8a38da46785afcaa7e65f9a45e7d753",
+                "DOCKER=true"
+            ],
+            "Cmd": [
+                "bash",
+                "start.sh"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD",
+                    "curl",
+                    "-f",
+                    "http://localhost:8080/health"
+                ],
+                "Interval": 30000000000,
+                "Timeout": 5000000000,
+                "Retries": 5
+            },
+            "Image": "ghcr.io/open-webui/open-webui:latest",
+            "Volumes": null,
+            "WorkingDir": "/app/backend",
+            "Entrypoint": null,
+            "Labels": {
+                "com.docker.compose.config-hash": "b54bb49f3715f77fa14aecce22f02c9970523d4358e1b8ad435a0c3a45bde379",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "ollama:service_healthy:false",
+                "com.docker.compose.image": "sha256:18c1475e636245e2f439b59b4a2b38e1965c881856092d21e5efc38da7e1dac3",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "hostinger",
+                "com.docker.compose.project.config_files": "/root/Hostinger/docker-compose.yml",
+                "com.docker.compose.project.working_dir": "/root/Hostinger",
+                "com.docker.compose.service": "openwebui",
+                "com.docker.compose.version": "5.0.0",
+                "org.opencontainers.image.created": "2025-12-22T06:04:00.049Z",
+                "org.opencontainers.image.description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+                "org.opencontainers.image.licenses": "NOASSERTION",
+                "org.opencontainers.image.revision": "a7271532f8a38da46785afcaa7e65f9a45e7d753",
+                "org.opencontainers.image.source": "https://github.com/open-webui/open-webui",
+                "org.opencontainers.image.title": "open-webui",
+                "org.opencontainers.image.url": "https://github.com/open-webui/open-webui",
+                "org.opencontainers.image.version": "main"
+            }
+        },
+        "NetworkSettings": {
+            "SandboxID": "9e4dcfcdd83ce9801bebe354106b9c1c2ea1527ab421bf731ff64cf52ef8b21c",
+            "SandboxKey": "/var/run/docker/netns/9e4dcfcdd83c",
+            "Ports": {
+                "8080/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "3000"
+                    },
+                    {
+                        "HostIp": "::",
+                        "HostPort": "3000"
+                    }
+                ]
+            },
+            "Networks": {
+                "hostinger_default": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": [
+                        "open-webui",
+                        "openwebui"
+                    ],
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "5896782cf498d1c706a13227dbf7175df3ca761b0004e657ff8d203f88a2207a",
+                    "EndpointID": "b52858a4262322fdc8378994546ffce8af3c417c27ce076f75f3795b496d1747",
+                    "Gateway": "172.19.0.1",
+                    "IPAddress": "172.19.0.6",
+                    "MacAddress": "c2:6a:5f:8c:b2:8c",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "open-webui",
+                        "openwebui",
+                        "c72244592ef0"
+                    ]
+                }
+            }
+        },
+        "ImageManifestDescriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:322953ff9743a63ab41fff7c7853f30aa63181d59fafa127ad181faad853aa24",
+            "size": 3712,
+            "platform": {
+                "architecture": "amd64",
+                "os": "linux"
+            }
+        }
+    }
+]

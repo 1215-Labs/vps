@@ -1,0 +1,281 @@
+[
+    {
+        "Id": "8ebf2db526ab122249927b0ffa4065a62205643cc1612eb5f3a917d021727e70",
+        "Created": "2026-01-02T01:32:57.289166419Z",
+        "Path": "/bin/ollama",
+        "Args": [
+            "serve"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 553392,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-01-02T01:33:04.316492564Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-01-02T01:53:39.292610666Z",
+                        "End": "2026-01-02T01:53:39.346616167Z",
+                        "ExitCode": 0,
+                        "Output": "NAME    ID    SIZE    MODIFIED \n"
+                    },
+                    {
+                        "Start": "2026-01-02T01:54:09.3480212Z",
+                        "End": "2026-01-02T01:54:09.398813671Z",
+                        "ExitCode": 0,
+                        "Output": "NAME    ID    SIZE    MODIFIED \n"
+                    },
+                    {
+                        "Start": "2026-01-02T01:54:39.399532754Z",
+                        "End": "2026-01-02T01:54:39.452569284Z",
+                        "ExitCode": 0,
+                        "Output": "NAME    ID    SIZE    MODIFIED \n"
+                    },
+                    {
+                        "Start": "2026-01-02T01:55:09.453477792Z",
+                        "End": "2026-01-02T01:55:09.52582753Z",
+                        "ExitCode": 0,
+                        "Output": "NAME    ID    SIZE    MODIFIED \n"
+                    },
+                    {
+                        "Start": "2026-01-02T01:55:39.526621537Z",
+                        "End": "2026-01-02T01:55:39.582201007Z",
+                        "ExitCode": 0,
+                        "Output": "NAME    ID    SIZE    MODIFIED \n"
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:2c9595c555fd70a28363489ac03bd5bf9e7c5bdf2890373c3a830ffd7252ce6d",
+        "ResolvConfPath": "/var/lib/docker/containers/8ebf2db526ab122249927b0ffa4065a62205643cc1612eb5f3a917d021727e70/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/8ebf2db526ab122249927b0ffa4065a62205643cc1612eb5f3a917d021727e70/hostname",
+        "HostsPath": "/var/lib/docker/containers/8ebf2db526ab122249927b0ffa4065a62205643cc1612eb5f3a917d021727e70/hosts",
+        "LogPath": "/var/lib/docker/containers/8ebf2db526ab122249927b0ffa4065a62205643cc1612eb5f3a917d021727e70/8ebf2db526ab122249927b0ffa4065a62205643cc1612eb5f3a917d021727e70-json.log",
+        "Name": "/ollama",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "docker-default",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "hostinger_ollama_data:/root/.ollama:rw"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "hostinger_default",
+            "PortBindings": {},
+            "RestartPolicy": {
+                "Name": "unless-stopped",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "Storage": {
+            "RootFS": {
+                "Snapshot": {
+                    "Name": "overlayfs"
+                }
+            }
+        },
+        "Mounts": [
+            {
+                "Type": "volume",
+                "Name": "hostinger_ollama_data",
+                "Source": "/var/lib/docker/volumes/hostinger_ollama_data/_data",
+                "Destination": "/root/.ollama",
+                "Driver": "local",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": ""
+            }
+        ],
+        "Config": {
+            "Hostname": "8ebf2db526ab",
+            "Domainname": "",
+            "User": "",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "11434/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "OLLAMA_HOST=0.0.0.0",
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LD_LIBRARY_PATH=/usr/local/nvidia/lib:/usr/local/nvidia/lib64",
+                "NVIDIA_DRIVER_CAPABILITIES=compute,utility",
+                "NVIDIA_VISIBLE_DEVICES=all"
+            ],
+            "Cmd": [
+                "serve"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD",
+                    "ollama",
+                    "list"
+                ],
+                "Interval": 30000000000,
+                "Timeout": 10000000000,
+                "Retries": 5
+            },
+            "Image": "ollama/ollama:latest",
+            "Volumes": null,
+            "WorkingDir": "",
+            "Entrypoint": [
+                "/bin/ollama"
+            ],
+            "Labels": {
+                "com.docker.compose.config-hash": "1654af850401cbd2587258a16678d5c2a0fa9e12f46f1172e7226fb450287cd7",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "",
+                "com.docker.compose.image": "sha256:2c9595c555fd70a28363489ac03bd5bf9e7c5bdf2890373c3a830ffd7252ce6d",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "hostinger",
+                "com.docker.compose.project.config_files": "/root/Hostinger/docker-compose.yml",
+                "com.docker.compose.project.working_dir": "/root/Hostinger",
+                "com.docker.compose.service": "ollama",
+                "com.docker.compose.version": "5.0.0",
+                "org.opencontainers.image.ref.name": "ubuntu",
+                "org.opencontainers.image.version": "24.04"
+            }
+        },
+        "NetworkSettings": {
+            "SandboxID": "b583478abe13762ffbc154c400a07cd4c39719c9fd4462e18ad344eb320991cb",
+            "SandboxKey": "/var/run/docker/netns/b583478abe13",
+            "Ports": {
+                "11434/tcp": null
+            },
+            "Networks": {
+                "hostinger_default": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": [
+                        "ollama",
+                        "ollama"
+                    ],
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "5896782cf498d1c706a13227dbf7175df3ca761b0004e657ff8d203f88a2207a",
+                    "EndpointID": "e0bf5d81c7b0b0f5734166f4f03bd2bf9f84c32095d5e04aefb58cff8f6120e3",
+                    "Gateway": "172.19.0.1",
+                    "IPAddress": "172.19.0.2",
+                    "MacAddress": "52:86:77:1c:e6:cf",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "ollama",
+                        "8ebf2db526ab"
+                    ]
+                }
+            }
+        },
+        "ImageManifestDescriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:6f5589597ef2cd6abb94cd34221ef46a880a4c5393973a646979e7804eb8b573",
+            "size": 1064,
+            "platform": {
+                "architecture": "amd64",
+                "os": "linux"
+            }
+        }
+    }
+]

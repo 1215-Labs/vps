@@ -1,0 +1,250 @@
+[
+    {
+        "Id": "a4c4bad0d2a7f0c937e21b21e0fe05d978522be147e14a526430110a93e357b9",
+        "Created": "2026-01-02T01:32:57.297883188Z",
+        "Path": "tail",
+        "Args": [
+            "-f",
+            "/dev/null"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 553376,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-01-02T01:33:04.315834642Z",
+            "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "Image": "sha256:bcaee42aa25c36228fb8a0eae94821c36417f7ea95fda62b93c0351761214d2b",
+        "ResolvConfPath": "/var/lib/docker/containers/a4c4bad0d2a7f0c937e21b21e0fe05d978522be147e14a526430110a93e357b9/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/a4c4bad0d2a7f0c937e21b21e0fe05d978522be147e14a526430110a93e357b9/hostname",
+        "HostsPath": "/var/lib/docker/containers/a4c4bad0d2a7f0c937e21b21e0fe05d978522be147e14a526430110a93e357b9/hosts",
+        "LogPath": "/var/lib/docker/containers/a4c4bad0d2a7f0c937e21b21e0fe05d978522be147e14a526430110a93e357b9/a4c4bad0d2a7f0c937e21b21e0fe05d978522be147e14a526430110a93e357b9-json.log",
+        "Name": "/ffmpeg",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "docker-default",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "/root/videos:/videos:rw"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "hostinger_default",
+            "PortBindings": {},
+            "RestartPolicy": {
+                "Name": "no",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "Storage": {
+            "RootFS": {
+                "Snapshot": {
+                    "Name": "overlayfs"
+                }
+            }
+        },
+        "Mounts": [
+            {
+                "Type": "bind",
+                "Source": "/root/videos",
+                "Destination": "/videos",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            }
+        ],
+        "Config": {
+            "Hostname": "a4c4bad0d2a7",
+            "Domainname": "",
+            "User": "",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "PATH=/lsiopy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "HOME=/root",
+                "LANGUAGE=en_US.UTF-8",
+                "LANG=en_US.UTF-8",
+                "TERM=xterm",
+                "S6_CMD_WAIT_FOR_SERVICES_MAXTIME=0",
+                "S6_VERBOSITY=1",
+                "S6_STAGE2_HOOK=/docker-mods",
+                "VIRTUAL_ENV=/lsiopy",
+                "LSIO_FIRST_PARTY=true",
+                "LIBVA_DRIVERS_PATH=/usr/local/lib/x86_64-linux-gnu/dri",
+                "LD_LIBRARY_PATH=/usr/local/lib",
+                "NVIDIA_DRIVER_CAPABILITIES=compute,video,utility",
+                "NVIDIA_VISIBLE_DEVICES=all"
+            ],
+            "Cmd": null,
+            "Image": "linuxserver/ffmpeg:latest",
+            "Volumes": null,
+            "WorkingDir": "/",
+            "Entrypoint": [
+                "tail",
+                "-f",
+                "/dev/null"
+            ],
+            "Labels": {
+                "build_version": "Linuxserver.io version:- 8.0.1-cli-ls51 Build-date:- 2025-12-25T23:18:55+00:00",
+                "com.docker.compose.config-hash": "91e8663a0d3fea59cad919003e9153e85583beb6ec2dc849250ba723e3245f40",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "",
+                "com.docker.compose.image": "sha256:bcaee42aa25c36228fb8a0eae94821c36417f7ea95fda62b93c0351761214d2b",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "hostinger",
+                "com.docker.compose.project.config_files": "/root/Hostinger/docker-compose.yml",
+                "com.docker.compose.project.working_dir": "/root/Hostinger",
+                "com.docker.compose.service": "ffmpeg",
+                "com.docker.compose.version": "5.0.0",
+                "maintainer": "thelamer",
+                "org.opencontainers.image.authors": "linuxserver.io",
+                "org.opencontainers.image.created": "2025-12-25T23:18:55+00:00",
+                "org.opencontainers.image.description": "A complete, cross-platform solution to record, convert and stream audio and video.",
+                "org.opencontainers.image.documentation": "https://docs.linuxserver.io/images/docker-ffmpeg",
+                "org.opencontainers.image.licenses": "GPL-3.0-only",
+                "org.opencontainers.image.ref.name": "79cbc25e0185ffb6b80230be5f4e1a05c15c0ef7",
+                "org.opencontainers.image.revision": "79cbc25e0185ffb6b80230be5f4e1a05c15c0ef7",
+                "org.opencontainers.image.source": "https://github.com/linuxserver/docker-ffmpeg",
+                "org.opencontainers.image.title": "Ffmpeg",
+                "org.opencontainers.image.url": "https://github.com/linuxserver/docker-ffmpeg/packages",
+                "org.opencontainers.image.vendor": "linuxserver.io",
+                "org.opencontainers.image.version": "8.0.1-cli-ls51"
+            }
+        },
+        "NetworkSettings": {
+            "SandboxID": "fe3246b1803803c5b4ce9eb48de034664aad8328552023ff61e37130478461d7",
+            "SandboxKey": "/var/run/docker/netns/fe3246b18038",
+            "Ports": {},
+            "Networks": {
+                "hostinger_default": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": [
+                        "ffmpeg",
+                        "ffmpeg"
+                    ],
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "5896782cf498d1c706a13227dbf7175df3ca761b0004e657ff8d203f88a2207a",
+                    "EndpointID": "aed18f4360d2459a55e430530d41fc4dc5ed42e8167ddec8af541c614ca3380c",
+                    "Gateway": "172.19.0.1",
+                    "IPAddress": "172.19.0.5",
+                    "MacAddress": "f6:ee:61:1a:47:00",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "ffmpeg",
+                        "a4c4bad0d2a7"
+                    ]
+                }
+            }
+        },
+        "ImageManifestDescriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:58112897c94c11bad1e86a02c1672528a82e38a6f2bb8de48f9068b9adcf0028",
+            "size": 2382,
+            "platform": {
+                "architecture": "amd64",
+                "os": "linux"
+            }
+        }
+    }
+]

@@ -1,0 +1,16 @@
+[
+    {
+        "CreatedAt": "2026-01-02T01:32:57Z",
+        "Driver": "local",
+        "Labels": {
+            "com.docker.compose.config-hash": "84e7e6b15cd11fec6cc0876bed957d9d2b53f39323f6718edfe81708c84d4e10",
+            "com.docker.compose.project": "hostinger",
+            "com.docker.compose.version": "5.0.0",
+            "com.docker.compose.volume": "n8n_data"
+        },
+        "Mountpoint": "/var/lib/docker/volumes/hostinger_n8n_data/_data",
+        "Name": "hostinger_n8n_data",
+        "Options": null,
+        "Scope": "local"
+    }
+]
